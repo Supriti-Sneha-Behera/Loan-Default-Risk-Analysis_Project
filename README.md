@@ -51,7 +51,8 @@ Banks give loans to customers but not everyone successfully repays them. When cu
 ---
 
 # Dashboard Walkthrough
-<img width="1432" height="806" alt="LoanDefaultRiskAnalysis_Dasboard_Picture" src="https://github.com/user-attachments/assets/5e79fee4-18ef-4160-a284-100d1119c306" />
+<img width="1417" height="802" alt="image" src="https://github.com/user-attachments/assets/f3dc34ae-908a-4898-9e0b-bc94f10849c3" />
+
 
 * Top-Level KPI Cards: Instantly display portfolio scale, volume, and monetary default exposure to ground stakeholders in the financial stakes.
 * Credit Score & DTI Distribution Charts: Map default rates across credit tiers and debt-to-income ratios to highlight how high debt and poor credit compound risk.
