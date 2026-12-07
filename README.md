@@ -51,7 +51,7 @@ Banks give loans to customers but not everyone successfully repays them. When cu
 ---
 
 # Dashboard Walkthrough
-<img width="1417" height="802" alt="image" src="https://github.com/user-attachments/assets/f3dc34ae-908a-4898-9e0b-bc94f10849c3" />
+<img width="1416" height="802" alt="image" src="https://github.com/user-attachments/assets/12e7be73-c777-4b8d-9412-3701f7438231" />
 
 
 * Top-Level KPI Cards: Instantly display portfolio scale, volume, and monetary default exposure to ground stakeholders in the financial stakes.
