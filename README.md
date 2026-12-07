@@ -64,7 +64,7 @@ Banks give loans to customers but not everyone successfully repays them. When cu
 1. README.md - project document
 2. `CustomerData_Excel_File` - raw dataset (255,347 records)
 3. `SQL_Script.sql` - run the script in MySQL Workbench to create the loandefaultrisk_analysis database, import the csv dataset, and execute the risk-segmentation queries.
-4. `LoanDefaultRiskAnalysis_PowerBI_File` - open the file in Microsoft Power BI Desktop to interact with the filters, inspect DAX measures, and explore borrower segments.
+4. `PowerBI_File` - open the file in Microsoft Power BI Desktop to interact with the filters, inspect DAX measures, and explore borrower segments.
 
 
 
